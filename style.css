@@ -1,0 +1,47 @@
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	color: #205529
+}
+
+.container {
+	margin: 0 auto;
+	background-color: #FAF2E6;
+	border-radius: 12px;
+	max-width: 480px;
+	margin-top: 64px;
+	padding: 40px 28px;
+	text-align: center;
+}
+
+.header {
+	max-width: 280px;
+	font-weight: 700;
+	font-size: 24px;
+	line-height: 108%;
+	margin-bottom: 12px;
+	text-wrap: balance;
+	margin-left: auto;
+		margin-right: auto;
+}
+
+.text {
+	font-size: 16px;
+	line-height: 136%;
+	margin-bottom: 20px;
+}
+
+.btn {
+	display: inline-block;
+	border-radius: 6px;
+	background: #205529;
+	color: #faf2e6;
+	font-size: 13px;
+	line-height: 136%;
+	border: none;
+	padding:  12px 16px;
+} 
